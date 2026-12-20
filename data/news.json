@@ -2,6 +2,132 @@
 "updated": "2026-12-20",
 "items": [
 {
+"date": "2026-12-20",
+"cat": "World",
+"head": "India hands over BRICS chairship to China for 2027",
+"sum": "India formally handed over the BRICS chairship to China for 2027 during the Fourth Meeting of BRICS Sherpas and Sous-Sherpas in Jaipur. India had hosted the annual summit in New Delhi in September 2026. The 11-member bloc accounts for roughly 49.5% of the world's population, 40% of global GDP, and 26% of global trade.",
+"facts": [
+"The handover concluded a two-day conclave of BRICS Sherpas and Sous-Sherpas in Jaipur.",
+"Indonesia joined BRICS in 2025, after Egypt, Ethiopia, Iran, Saudi Arabia, and the UAE joined in 2024.",
+"BRICS represents about 49.5% of global population, 40% of global GDP, and 26% of global trade."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+"q": "Where was the fourth meeting of BRICS Sherpas and Sous-Sherpas held in December 2026?",
+"a": "Jaipur",
+"w": [
+"New Delhi",
+"Bengaluru",
+"Chennai"
+],
+"auto": true
+},
+{
+"date": "2026-12-20",
+"cat": "Defence",
+"head": "IAF to induct indigenous basic trainer aircraft HTT-40 'Ankur'",
+"sum": "The Indian Air Force is set to formally induct the indigenous HTT-40 basic trainer aircraft, named Ankur, at Air Force Station Tambaram in Chennai on December 22. Built by Hindustan Aeronautics Limited, the aircraft features a glass cockpit and advanced avionics to assist ab-initio pilot training.",
+"facts": [
+"Ankur is an indigenously built basic trainer aircraft manufactured by Hindustan Aeronautics Limited.",
+"The aircraft is equipped with a modern glass cockpit and advanced avionics.",
+"Induction is scheduled to take place at Air Force Station Tambaram in Chennai."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/",
+"q": "Which organisation indigenously built the basic trainer aircraft HTT-40 'Ankur'?",
+"a": "Hindustan Aeronautics Limited",
+"w": [
+"Bharat Electronics Limited",
+"Defence Research and Development Organisation",
+"Boeing India"
+],
+"auto": true
+},
+{
+"date": "2026-12-20",
+"cat": "Economy",
+"head": "India's pharma exports exceed ₹2 lakh crore in 2025-26",
+"sum": "Union Minister Dr Jitendra Singh announced that India's pharmaceutical exports exceeded ₹2 lakh crore in 2025-26. Speaking at the 75th Indian Pharmaceutical Congress, he noted that the industry is currently valued at over $60 billion and is projected to reach $130 billion by 2030.",
+"facts": [
+"India's pharmaceutical exports crossed ₹2 lakh crore in the 2025-26 financial year.",
+"The sector is projected to expand from over $60 billion to $130 billion by 2030.",
+"The Department of Biotechnology conducted a successful clinical trial of indigenous gene therapy for haemophilia."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-pharmaceutical-exports-exceed-%e2%82%b92-lakh-crore-in-2025-26-says-dr-jitendra-singh/",
+"q": "According to Union Minister Dr Jitendra Singh, what was the value of India's pharmaceutical exports in 2025-26?",
+"a": "more than 2 lakh crore rupees",
+"w": [
+"more than 1 lakh crore rupees",
+"more than 3 lakh crore rupees",
+"more than 5 lakh crore rupees"
+],
+"auto": true
+},
+{
+"date": "2026-12-20",
+"cat": "Reports",
+"head": "MoRTH releases 2025 report on road accidents in million-plus cities",
+"sum": "According to the 'Road Accidents in India' report by the Ministry of Road Transport and Highways, Delhi recorded the highest number of road accidents among 50 million-plus cities in 2025. Bengaluru ranked second, while Chennai was placed third. Over-speeding was identified as the primary traffic violation leading to accidents.",
+"facts": [
+"Delhi, Bengaluru, and Chennai recorded the top three highest accident numbers among 50 million-plus cities in 2025.",
+"The report is compiled on a calendar year basis by the Transport Research Wing of MoRTH.",
+"Over-speeding was identified as the leading traffic violation causing accidents and fatalities."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
+"q": "Which city recorded the highest number of road accidents among 50 Indian million-plus cities in 2025?",
+"a": "Delhi",
+"w": [
+"Bengaluru",
+"Chennai",
+"Hyderabad"
+],
+"auto": true
+},
+{
+"date": "2026-12-20",
+"cat": "Polity",
+"head": "Centre lists six new bills for Winter Session of Parliament",
+"sum": "The Central Government has listed six new bills for consideration during the Winter Session of Parliament. The proposed legislative business includes three amendments to Goods and Services Tax laws, the Corporate Laws Amendment Bill, 2026, and measures to strengthen national anti-doping regulations.",
+"facts": [
+"The National Anti-Doping (Amendment) Bill, 2026 aligns domestic law with the revised World Anti-Doping Code of 2027.",
+"The NCT of Delhi Laws (Special Provisions) Second Amendment Bill, 2026 extends existing legal validity till December 2030.",
+"Three listed bills seek amendments to the Central GST, Integrated GST, and Union Territory GST Acts."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/govt-convenes-all-party-meeting-today-ahead-of-winter-session-of-parliament-beginning-tomorrow/",
+"q": "Until which month and year does the NCT of Delhi Laws (Special Provisions) Second Amendment Bill, 2026 seek to extend validity?",
+"a": "December 2030",
+"w": [
+"December 2028",
+"December 2027",
+"December 2032"
+],
+"auto": true
+},
+{
+"date": "2026-12-20",
+"cat": "Defence",
+"head": "India and Egypt hold defence talks on co-production and security",
+"sum": "Defence Minister Rajnath Singh is scheduled to hold bilateral talks with Egypt's Minister of Defence, Lieutenant General Ashraf Salem Zaher, in New Delhi. The visit focuses on exploring joint ventures, technology cooperation, defence manufacturing, and co-production between the two countries.",
+"facts": [
+"India and Egypt elevated their bilateral ties to a Strategic Partnership in 2023.",
+"Both countries agreed on a bilateral defence cooperation plan for 2026–27.",
+"A Memorandum of Understanding on bilateral defence cooperation was signed during Rajnath Singh's visit to Egypt in 2022."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece",
+"q": "In which year were the bilateral ties between India and Egypt elevated to a Strategic Partnership?",
+"a": "2023",
+"w": [
+"2021",
+"2022",
+"2024"
+],
+"auto": true
+},
+{
 "date": "2026-12-19",
 "cat": "Economy",
 "head": "UFBU Opposes Proposed Banking Corporate Governance Reforms Bill, 2026",
@@ -868,5 +994,5 @@
 "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
 ],
-"auto_run": "2026-12-20T06:42:43+05:30"
+"auto_run": "2026-12-20T19:05:38+05:30"
 }
