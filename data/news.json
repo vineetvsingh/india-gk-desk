@@ -1,6 +1,131 @@
 {
-"updated": "2026-12-17",
+"updated": "2026-12-20",
 "items": [
+{
+"date": "2026-12-19",
+"cat": "Economy",
+"head": "UFBU Opposes Proposed Banking Corporate Governance Reforms Bill, 2026",
+"sum": "The United Forum of Bank Unions has opposed the proposed Banking Corporate Governance Reforms Bill, 2026, cautioning against provisions that could lead to the privatisation of state-run lenders. The draft legislation seeks to hike the foreign direct investment cap in public sector banks from 20% to 49% and extend the tenure of Managing Directors up to 10 years.",
+"facts": [
+"The Bill proposes raising the FDI limit in public sector banks to 49% from the existing 20%.",
+"It seeks to abolish the posts of Workmen Directors and Officer Directors on bank boards.",
+"The draft provides for extending the tenure of Managing Directors of public sector banks to up to 10 years."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
+"q": "What is the proposed foreign direct investment limit in public sector banks under the Banking Corporate Governance Reforms Bill, 2026?",
+"a": "49%",
+"w": [
+"20%",
+"51%",
+"74%"
+],
+"auto": true
+},
+{
+"date": "2026-12-19",
+"cat": "Awards",
+"head": "Lok Sabha Speaker Om Birla Conferred National Eminence Award",
+"sum": "Lok Sabha Speaker Om Birla was honoured with the National Eminence Award in the Public Leadership category at the 29th SIES Sri Chandrasekharendra Saraswathi National Eminence Awards in Mumbai. The award is presented by the South Indian Education Society to recognise contributions to public life. Birla is the third Lok Sabha Speaker to receive this honour.",
+"facts": [
+"Om Birla received the award at the 29th SIES Sri Chandrasekharendra Saraswathi National Eminence Awards in Mumbai.",
+"He became the third Lok Sabha Speaker to win this honour, after P. A. Sangma and Somnath Chatterjee."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/lok-sabha-speaker-om-birla-receives-national-eminence-award-for-public-leadership/",
+"q": "Who was honoured with the National Eminence Award in the Public Leadership category at the 29th SIES awards ceremony?",
+"a": "Om Birla",
+"w": [
+"P. A. Sangma",
+"Somnath Chatterjee",
+"Sanjay Seth"
+],
+"auto": true
+},
+{
+"date": "2026-12-19",
+"cat": "Polity",
+"head": "NCPCR Issues Draft Norms on Social Media and Gaming Use by Children",
+"sum": "The National Commission for Protection of Child Rights has released draft guidelines on the Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children. The proposed safeguards mandate parental supervision, child-friendly safety features, and data privacy. The regulations apply to all platforms catering to users in India or abroad.",
+"facts": [
+"The draft guidelines were issued by the National Commission for Protection of Child Rights (NCPCR).",
+"The guidelines establish safeguards such as parental supervision, data privacy, and protection from addictive features.",
+"Stakeholders and the public have been invited to submit suggestions until 20th January."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/centre-releases-draft-guidelines-for-safe-use-of-social-media-and-online-gaming-platforms-by-children/",
+"q": "Which body issued the draft guidelines on the Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children?",
+"a": "National Commission for Protection of Child Rights",
+"w": [
+"Telecom Regulatory Authority of India",
+"Central Board of Film Certification",
+"Press Council of India"
+],
+"auto": true
+},
+{
+"date": "2026-12-19",
+"cat": "Economy",
+"head": "India's Exports Reach $568 Billion During April-October FY27",
+"sum": "India's export sector was estimated at 568 billion dollars during the April-October period of financial year 2026-27, registering a year-on-year growth of over 16 percent. Public Sector Banks have been advised to target at least 20 percent growth in export financing by March to improve liquidity and credit access for micro, small, and medium enterprises.",
+"facts": [
+"Exports reached $568 billion during April-October FY27, recording over 16% year-on-year growth.",
+"Total exports reached 863 billion dollars in financial year 2025-26, marking five straight years of growth.",
+"Public Sector Banks were asked to pursue a growth target of at least 20% in export financing by March."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-exports-grow-over-16-to-568-billion-during-april-october/",
+"q": "What growth target in export financing by March has been set for Public Sector Banks?",
+"a": "at least 20 percent",
+"w": [
+"at least 10 percent",
+"at least 15 percent",
+"at least 25 percent"
+],
+"auto": true
+},
+{
+"date": "2026-12-19",
+"cat": "Economy",
+"head": "IRCTC Partners with Quality Council of India for Customer Satisfaction Survey",
+"sum": "The Indian Railway Catering and Tourism Corporation has signed an MoU with the Quality Council of India to conduct a pan-India third-party customer satisfaction survey across its hospitality and catering network. The collaboration will establish an independent data-driven framework to evaluate passenger feedback and audit food safety in base kitchens.",
+"facts": [
+"IRCTC partnered with the Quality Council of India (QCI) for an independent third-party survey.",
+"The collaboration includes food safety and hygiene audits of base kitchens and infrastructure assessments.",
+"The survey aims to establish an objective framework to assess passenger service quality across Indian Railways."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/irctc-partners-with-qci-for-pan-india-customer-satisfaction-survey/",
+"q": "Which organisation has IRCTC partnered with to conduct a pan-India customer satisfaction survey across its catering network?",
+"a": "Quality Council of India",
+"w": [
+"Bureau of Indian Standards",
+"Food Safety and Standards Authority of India",
+"National Productivity Council"
+],
+"auto": true
+},
+{
+"date": "2026-12-18",
+"cat": "Awards",
+"head": "TANKER Foundation Founder Georgi Abraham Receives ISN Presidential Medal",
+"sum": "Georgi Abraham, founder trustee of the TANKER Foundation, received the Presidential Medal of the Indian Society of Nephrology at its 55th annual conference, ISNCON 2026, held in Kochi. The medal acknowledges his contributions to clinical nephrology, medical education, and accessible kidney care. He also assumed charge as president of the society.",
+"facts": [
+"The medal was conferred at the 55th annual conference of the Indian Society of Nephrology, ISNCON 2026, in Kochi.",
+"Dr. Abraham also assumed charge as the president of the Indian Society of Nephrology.",
+"TANKER Foundation was established in 1993 to provide subsidized dialysis and financial assistance to underprivileged patients."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/tamil-nadu/tanker-founder-receives-indian-society-of-nephrology-medal/article71835330.ece",
+"q": "Who was conferred the Presidential Medal of the Indian Society of Nephrology at ISNCON 2026?",
+"a": "Georgi Abraham",
+"w": [
+"Amitesh Kumar",
+"Arun C. Inamdar",
+"A.M. Khan"
+],
+"auto": true
+},
 {
 "date": "2026-12-17",
 "cat": "Economy",
@@ -743,5 +868,5 @@
 "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
 ],
-"auto_run": "2026-12-17T06:58:30+05:30"
+"auto_run": "2026-12-20T06:42:43+05:30"
 }

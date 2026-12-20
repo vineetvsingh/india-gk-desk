@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T14:04:49Z",
+"updated": "2026-12-20T01:13:58Z",
 "items": [
 {
 "kind": "post",
@@ -24,6 +24,12 @@
 "d": "14 Dec 2026",
 "t": "CPI inflation for November 2026 is released",
 "msg": "“CPI inflation for November 2026 is released” was due 14 Dec 2026. Add what happened and remove the entry from upcoming."
+},
+{
+"kind": "link",
+"label": "India and European Union sign landmark Free Trade Agreement",
+"url": "https://newsonair.gov.in/india-eu-sign-landmark-fta-in-brussels-in-presence-of-pm-modi-and-eu-leaders/",
+"msg": "Source link for “India and European Union sign landmark Free Trade Agreement” leads to error 404. Find a working link for the same fact."
 },
 {
 "kind": "data",
