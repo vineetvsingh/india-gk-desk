@@ -1,6 +1,131 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-22",
 "items": [
+{
+"date": "2026-12-22",
+"cat": "World",
+"head": "India-UAE Archival Exhibition Opens at Sheikh Zayed Festival",
+"sum": "An archival exhibition highlighting the historical ties between India and the United Arab Emirates has opened at the Sheikh Zayed Festival in Abu Dhabi. The exhibition marks 55 years of diplomatic relations between the two countries. It is jointly organized by the National Archives of India and the UAE National Library and Archives.",
+"facts": [
+"The exhibition marks the milestone of 55 years of diplomatic relations between India and the UAE.",
+"It is jointly curated by the National Archives of India and the UAE National Library and Archives.",
+"The exhibition emerged as an initiative under the India-UAE Cultural Council."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-uae-archival-exhibition-showcasing-historic-ties-opens-at-sheikh-zayed-festival-in-abu-dhabi-inb/",
+"q": "Where has the India-UAE archival exhibition opened to commemorate 55 years of bilateral diplomatic relations?",
+"a": "Sheikh Zayed Festival in Abu Dhabi",
+"w": [
+"Sharjah Heritage Days",
+"Dubai Expo City",
+"Qasr Al Hosn in Abu Dhabi"
+],
+"auto": true
+},
+{
+"date": "2026-12-22",
+"cat": "Health",
+"head": "Centre Approves ₹200-Crore Super Speciality Block at UCMS-GTB Hospital",
+"sum": "The Union Ministry of Health and Family Welfare has approved a detailed project report for a 250-bedded Super Speciality Block with a dedicated Trauma Centre at UCMS-GTB Hospital in Delhi. With a total outlay exceeding ₹200 crore, the project aims to expand tertiary healthcare capacity. The facility will feature eight major and four minor operating theatres.",
+"facts": [
+"The project outlay for the facility at UCMS-GTB Hospital in Delhi exceeds 200 crore rupees.",
+"The 250-bedded block will include 75 ICU and High-Dependency Unit beds and 20 triage and trauma beds.",
+"The complex will be equipped with eight major and four minor operating theatres."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/govt-approves-%e2%82%b9244-87-crore-project-for-super-speciality-block-with-dedicated-trauma-centre-at-ucms-gtb-hospital-delhi/",
+"q": "At which hospital in Delhi has the Centre approved a 250-bedded Super Speciality Block with a dedicated Trauma Centre?",
+"a": "University College of Medical Sciences-Guru Teg Bahadur Hospital",
+"w": [
+"Safdarjung Hospital",
+"Lady Hardinge Medical College",
+"Vardhman Mahavir Medical College"
+],
+"auto": true
+},
+{
+"date": "2026-12-21",
+"cat": "Science",
+"head": "ISRO Tests Crew Module Uprighting System for Gaganyaan Mission",
+"sum": "ISRO has completed the functional validation test of the Crew Module Uprighting System for the Gaganyaan mission. The system ensures the safe recovery and upright posture of the crew module following splashdown in sea waters. The test was conducted at the Liquid Propulsion System Centre in Thiruvananthapuram in collaboration with the Vikram Sarabhai Space Centre.",
+"facts": [
+"The system is designed to keep afloat a six-tonne Crew Module mass after sea splashdown.",
+"The test demonstrated simultaneous inflation of three secondary floats of 400 litre capacity.",
+"The test was carried out at the Liquid Propulsion System Centre, Thiruvananthapuram, with VSSC."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece",
+"q": "At which facility was the functional validation test of Gaganyaan's Crew Module Uprighting System conducted?",
+"a": "Liquid Propulsion System Centre, Thiruvananthapuram",
+"w": [
+"Satish Dhawan Space Centre, Sriharikota",
+"U R Rao Satellite Centre, Bengaluru",
+"Space Applications Centre, Ahmedabad"
+],
+"auto": true
+},
+{
+"date": "2026-12-21",
+"cat": "Economy",
+"head": "Government Tables First Supplementary Demand for Grants for 2026-27",
+"sum": "The Union government placed its first Supplementary Demand for Grants for 2026-27 before the Lok Sabha, involving an additional cash outgo of ₹1.1 lakh crore. Subsidies accounted for the largest share at ₹41,746.44 crore to meet higher food and fertilizer costs. The Ministry of New and Renewable Energy received the largest net cash outgo allocation.",
+"facts": [
+"The net cash outgo under the first Supplementary Demand for Grants is pegged at ₹1.1 lakh crore, or 0.3% of GDP.",
+"The Ministry of New and Renewable Energy accounted for ₹27,844.8 crore, or 25.3% of the net cash outgo.",
+"PM Surya Ghar Muft Bijli Yojana accounted for ₹24,897.54 crore of the requested allocations."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/business/government-seeks-lok-sabha-nod-to-spend-additional-11-lakh-crore-mostly-on-subsidies/article71841146.ece",
+"q": "Which scheme received an allocation of ₹24,897.54 crore under the first Supplementary Demand for Grants for 2026-27?",
+"a": "PM Surya Ghar Muft Bijli Yojana",
+"w": [
+"PM Kusum Yojana",
+"Pradhan Mantri Ujjwala Yojana",
+"PM Awas Yojana"
+],
+"auto": true
+},
+{
+"date": "2026-12-21",
+"cat": "Appointments",
+"head": "President Appoints Justice Mishra and K.M. Nataraj to Supreme Court",
+"sum": "President Droupadi Murmu has appointed Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra and senior advocate K.M. Nataraj as Supreme Court judges. The appointments bring the Supreme Court to its full sanctioned judicial strength of 38 judges. K.M. Nataraj was directly elevated to the bench while serving as an Additional Solicitor General of India.",
+"facts": [
+"The appointments bring the Supreme Court to its full sanctioned strength of 38 judges.",
+"K.M. Nataraj was serving as an Additional Solicitor General of India prior to his appointment."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece",
+"q": "What is the full sanctioned judicial strength of the Supreme Court of India?",
+"a": "38 judges",
+"w": [
+"34 judges",
+"36 judges",
+"31 judges"
+],
+"auto": true
+},
+{
+"date": "2026-12-21",
+"cat": "Economy",
+"head": "RBI Issues Final Directions on Secondary Market G-Sec Transactions",
+"sum": "The Reserve Bank of India has issued final directions governing secondary market transactions in government securities after consulting market participants. The central bank also revised its Master Direction on Repurchase Transactions. The updated norms incorporate market timings and allow repurchase transactions on securities previously sold through outright trades.",
+"facts": [
+"The directions consolidate instructions governing secondary market transactions in government securities.",
+"The Master Direction on Repurchase Transactions was updated to specify market timings.",
+"The new rules permit repo of securities previously sold through outright transactions."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/rbi-issues-final-directions-on-secondary-market-transactions-in-government-securities/",
+"q": "Which Master Direction was updated by the RBI alongside directions on secondary market government securities?",
+"a": "Master Direction on Repurchase Transactions",
+"w": [
+"Master Direction on Priority Sector Lending",
+"Master Direction on Financial Inclusion",
+"Master Direction on Money Market Instruments"
+],
+"auto": true
+},
 {
 "date": "2026-12-20",
 "cat": "World",
@@ -994,5 +1119,5 @@
 "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
 ],
-"auto_run": "2026-12-20T19:05:38+05:30"
+"auto_run": "2026-12-22T07:08:55+05:30"
 }
