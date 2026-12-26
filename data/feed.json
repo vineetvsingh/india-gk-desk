@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-26T19:29:45Z",
+"updated": "2026-12-26T23:47:07Z",
 "items": [
+{
+"t": "2026-12-26T21:59:58Z",
+"cat": "Government",
+"head": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc25ha0ZJb2VZdjFMRm90SzlnTjVIS21BU0pmUEtwVEdMcnFtTjlILXI4Vm5wcUNTWjJqeEdHOVY0ODBaYkY0X0g2bktsYWlBOHZPVGtQT3dya2RoalN1bmhjS19Ta2t6VzBjRF85TXZNNmJYdEV1RlJaWkN6eGQ5WmdB?oc=5"
+},
+{
+"t": "2026-12-26T18:54:13Z",
+"cat": "Polity",
+"head": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+},
 {
 "t": "2026-12-26T18:22:51Z",
 "cat": "Awards",
@@ -91,6 +105,27 @@
 "head": "India’s GDP Performance",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93ZjFnendiOTJmY3pRc21xdnBCQ3p2SkJ4OG11eVhpbjIyTDY2b1M5MEZsQ3NlYUdmQ2l3b0tHdTJ0YnNleUxFZDBGaENOYTEwc0tTUWRaeUdIeDdXa3lVT3VxVlQ3bzJHMkNhcHNUVGZNMTd1QjdvWWJ3?oc=5"
+},
+{
+"t": "2026-12-26T16:05:00Z",
+"cat": "Government",
+"head": "LokOS: A Digital Backbone for Rural Livelihoods",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXckdfMzBJb2gwdzhZWXEzaEczUktsYnNHVmQ0eDBLdTF2QWwxSmQxZXh1M1hXVFVkU1duNXp2RE5KM2Z2T1dsc2Y0T2JGQTdUQlBMN19NLWlTOWYzd3BIM3E0SUZWTFBjQlkxYmh2Q0lkX3VsczJPNjNR?oc=5"
+},
+{
+"t": "2026-12-26T16:05:00Z",
+"cat": "Government",
+"head": "Nutrient-Based Subsidy Rates for Rabi 2026-27",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvcDRGSGdwVWtwR0d5ZnYwX29sekZKRzVMazZaWFBMNGlUSk9nX2FKLXpQUklHOFJZY21CWFBqTF9xWXNEcEhuZGRHUUs0czF3UjBsd0V0ZE1JTnlETGdlMmpITkpxUTFJLTRUTzZDQnNFUjdIVnpVdHBR?oc=5"
+},
+{
+"t": "2026-12-26T16:05:00Z",
+"cat": "Government",
+"head": "eSARAS: Expanding Markets, Empowering Rural Women",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBeW83SWsyVXRIM2JPTFlVWHBiMnZHNHJGNVZSWFA2MkxndnJIRDFmTUtNSnFuV2xkYnhBOEk2d3Rta3hsWl81a3QzRl9aYWl4THExRkphTkRMaHlJdU4xVmVOR3NsWmMzOWhnZlYyck1BLUJMVldPczhR?oc=5"
 },
 {
 "t": "2026-12-26T15:56:52Z",
@@ -1801,6 +1836,13 @@
 "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece"
 },
 {
+"t": "2026-12-24T11:30:23Z",
+"cat": "Economy",
+"head": "Gold and silver prices up",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/gold-and-silver-prices-up-2/"
+},
+{
 "t": "2026-12-24T11:27:07Z",
 "cat": "Economy",
 "head": "Lok Sabha passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
@@ -1855,6 +1897,13 @@
 "head": "Rural Households in Drought-Affected Areas of Five States to Now Get a Guarantee of 175 Days of Employment",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PN2ZaU2gzS3JBZlp6RmoxdGtJLXdVd0d4eG13Q1N6T2xQajFwS3QwY3J0TF9pRy1TdklQNGIzNkhpbEkxX19YZEtFYU1VSlkxcFRnSDVDWWp2X29KanZIRmhFbW9CWmNR?oc=5"
+},
+{
+"t": "2026-12-24T11:13:56Z",
+"cat": "Economy",
+"head": "Rupee depreciates by 9 paise against US dollar",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
 },
 {
 "t": "2026-12-24T11:10:34Z",
@@ -2751,55 +2800,6 @@
 "head": "Sebi bars 12 over alleged stock tips in algo guise, impounds ₹47.59 crore",
 "src": "Business Standard",
 "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSm85Z0h2MGJzRlAxU0NtSG9CQll4SkhMdV9SU2EzMzNJbk1vNHpadnR5M1g5T00yY1JoYlVCUnh3RTQxNllnRVQzRVpNUDJsSDJ2Nm1TZkdyRHpWY19JQlRhVkRveERvakp2SkM3STFYckxraERCMV9ObDBILWpLa0RybFd6bGw5MGxHUGw3QlItalJHaUZBQTNmUnNHQkRPcFdCR3FQdC0tSTBDbzNMcTlOSWNrSFRrTDBuOVUzMWlUc0NnUnRDT1FjOGE5NGRRcS15X9IB2gFBVV95cUxQa21GRkhZcFY5UHBsMG9FeGFlN1ExbVRBWFpoNTVBdVBCREgyZE1ZRUo1SkN4czdmUElwQ1hiUzZYLUY4UUdQeFdiVG9xbEdUT3ZTcnp6Y0dJU21jTXFjTDFWOHBUd3BVN09TRHpNYjNic2x6UTViY2VGalJvd1RQbmdIT2EtemNMYlZGNHV2VUxCei1uZGx2T3NaU21PLS1idzJQZkhoam5tQjRCeXZ0WExSUXJaWktBb05Pb0Vla3QwMGd5YnF0LTJhcEUyZTlmM2U3OHZyNDQzQQ?oc=5"
-},
-{
-"t": "2026-12-23T12:01:00Z",
-"cat": "Polity",
-"head": "Parliament Question: Advancement made in R&D by Higher Education Institutions",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fV05Ca1kwa05KOVBmVHFKRktmWG9PRDJDTXJCdE9wRzM5V1gtLTNiNUEwWDNBSE1IRHhibzhQaWE2bXd4VFg3WDRKWE9YM1VqMzdmd1luZEcwODBPUndaYVh1Q2R2UWEtejFz?oc=5"
-},
-{
-"t": "2026-12-23T11:54:00Z",
-"cat": "Government",
-"head": "GRAIN STORAGE CAPACITY CREATED BY COOPERATIVES IN PUNJAB",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82RTRGT3Y5YVRFNnhRdVlyQ2xDQURlNjU0NFlnUnRScDN4MkZreFpHVWt3WUNKY0lIUTNXbWc3NEhlZlNHa1QyT19WSEpaSnp0NW55NmFhYjZkMmo4MW5JQk94OWJ5V2NqMUhN?oc=5"
-},
-{
-"t": "2026-12-23T11:49:00Z",
-"cat": "Government",
-"head": "DRI busts international smuggling syndicate at Kolkata Airport; seizes 3 kg gold, 110 iPhones 40 drones, and sundry items valued around Rs. 6 crore; four arrested",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMWUtObmpEaFVUUVJTZDNta3Y3RkZPOFozLVVPRW1ydzQwTzdsMWRYMXJrd3BnNmZ1bW1QbzFXRjVkNHhVYkNhT09WcERpZk1ISUNxZnhsdm5jRnhMekx5U0t4bERpTms1V0E?oc=5"
-},
-{
-"t": "2026-12-23T11:43:52Z",
-"cat": "Science",
-"head": "ZSI scientists discover new species of Indo-Burmese pangolin",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/science/zsi-scientists-discover-new-species-of-indo-burmese-pangolin/article69085347.ece"
-},
-{
-"t": "2026-12-23T11:43:00Z",
-"cat": "Government",
-"head": "MULTI-STATE CO-OPERATIVE SOCIETIES (AUDITOR’S REPORT) ORDER, 2026",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12UUV1azdXWmRNQ0RlRlJJX1R6ekFfVjZmUjZUa2FLU1hUYUNfT3k0MnZXRDBvaGVhMUV4U1RyUUxVZ2VmaGZJQjROMjhkV0JLOE55QVJENlEyU2ZXdXBqNVM0UFY2SjhYWmg4?oc=5"
-},
-{
-"t": "2026-12-23T11:41:30Z",
-"cat": "Polity",
-"head": "Karnataka Assembly passes state flag Bill: Can states have their own flags?",
-"src": "The Indian Express",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0lGb290NDZlank2TWNMUm5LaDZfVlZsNG1IZ19UZUIxTGZOQjB6NzE3ZE94WVlyV3lfczVzb3F0dkp0UGdOenpjY3lRcGtVWUZxVUsxOGxnRE44RVlXckVLWVJjZWlqLXBfVjVzYk1maW1tNm9YQ2NyWDEtUHE4RHZ4UlV3YXJEODdrQzNBM01lUENrdXVGYzVuM1BKYjVNWlktd0JEc1RvVUliNllRX2FwRE1mb3pFQmV1UmMwNU1mVjY5cjZJ0gHOAUFVX3lxTE9iUGJLSmpuWlc1V0RDTVE3Zjd0N0JlZTZEOWxDRHRhSDdPNWt6dkRET2ItbENSUGU3dkdWcVFabExaUFlXRHRzb1pVX25VakRxdnVMb1R5c3FaamgxUEFucmVnZzdqMnBoZlFHWG9RRV82aWdxdWFFNkxPT09fLV9BTFBacmMzMlJ3OWVNSFd2cFZjclNBVHhRcEIycTN3M2sxZlBjUUdhRVBZOXktbVRfeHpKaC02RS1STkZQU01VZWFJZllXUm40VmlQOXVB?oc=5"
-},
-{
-"t": "2026-12-23T11:34:00Z",
-"cat": "Government",
-"head": "PMJVK promotes infrastructure development in key sectors such as Health, Education, Skill Development, Women-centric projects, Sanitation, Sports, Renewable Energy and Community Infrastructure",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8waENmTmpveHNOV29DZmRlSG1PVm1ocUp0NDlQZGVXcmxPM3EzTk12T1JDc01VRWVCcEhUcjlncEUzeUhhenJ4dWh2aUk4QTZiUGhBd2tpMVRCM0ZobmpZU1Zsb3VFVGs2QmxF?oc=5"
 }
 ]
 }
