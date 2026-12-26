@@ -1,6 +1,132 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-26",
 "items": [
+{
+"date": "2026-12-25",
+"cat": "Defence",
+"head": "DRDO Conducts Deep-Dive Trials of High Endurance Autonomous Underwater Vehicle",
+"sum": "The Defence Research and Development Organisation successfully completed deep-dive trials of its High Endurance Autonomous Underwater Vehicle in the Arabian Sea. The vehicle demonstrated autonomous navigation, control systems, and an indigenously developed autopilot. Indigenous SONAR systems developed by NPOL successfully detected targets and mapped the seabed.",
+"facts": [
+"Deep-dive trials of the High Endurance Autonomous Underwater Vehicle were conducted in the Arabian Sea in December 2026.",
+"Indigenous SONAR systems developed by NPOL successfully detected underwater targets and mapped the seabed.",
+"The trials were jointly conducted by DRDO's NSTL, NPOL, CAIR, the Indian Navy, and Cochin Shipyard Limited."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+"q": "Which laboratory developed the SONAR systems used in the deep-dive trials of the HEAUV?",
+"a": "Naval Physical and Oceanographic Laboratory",
+"w": [
+"Cochin Shipyard Limited",
+"Centre for Artificial Intelligence & Robotics",
+"Naval Science and Technological Laboratory"
+],
+"auto": true
+},
+{
+"date": "2026-12-25",
+"cat": "Schemes",
+"head": "Union Minister Launches 'One Pensioner, One Portal' Initiative",
+"sum": "Union Minister Dr. Jitendra Singh announced the 'One Pensioner, One Portal' initiative on Good Governance Day 2026 to integrate pension services across Central Civil Ministries and Departments on a unified digital platform. An 83 crore rupee Central Sector Scheme has been approved for 2026-27 to 2030-31 to support the project. Pensioners will get a unique user ID and single sign-on access.",
+"facts": [
+"An 83 crore rupee Central Sector Scheme was approved for the portal initiative spanning 2026-27 to 2030-31.",
+"The initiative unifies fragmented services across platforms like Bhavishya, CPENGRAMS, and bank portals.",
+"Pensioners will be provided with a unique user ID and single sign-on access to pension services."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/one-pensioner-one-portal-integrates-pension-related-services-on-unified-digital-platform-says-union-minister-jitendra-singh/",
+"q": "What is the approved outlay for the Central Sector Scheme under the 'One Pensioner, One Portal' initiative?",
+"a": "83 crore rupee",
+"w": [
+"50 crore rupee",
+"250 crore rupee",
+"200 crore rupee"
+],
+"auto": true
+},
+{
+"date": "2026-12-25",
+"cat": "Polity",
+"head": "Odisha Law Commission Recommends Uniform Civil Code for State",
+"sum": "The Law Commission constituted by the Odisha government has recommended implementing a Uniform Civil Code to standardise legal frameworks for marriage, divorce, and inheritance. Headed by retired High Court judge Justice Biswanath Rath, the panel advised exempting Scheduled Tribes to safeguard their customary practices. It also recommended mandatory registration of all marriages and live-in relationships.",
+"facts": [
+"The Odisha Law Commission is headed by retired Orissa High Court judge Justice Biswanath Rath.",
+"The commission recommended exempting Scheduled Tribes from the UCC to preserve their customary protections.",
+"Mandatory registration has been proposed for all marriages and live-in relationships across religious communities."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/odisha/odisha-law-commission-recommends-introduction-of-ucc/article71856659.ece",
+"q": "Who serves as the chairperson of the Odisha Law Commission that recommended the Uniform Civil Code?",
+"a": "Justice Biswanath Rath",
+"w": [
+"Justice Ashwani Kumar Mishra",
+"Justice P.P. Chaudhary",
+"Justice Mohan Yadav"
+],
+"auto": true
+},
+{
+"date": "2026-12-25",
+"cat": "Defence",
+"head": "Neemuch CRPF Campus Renamed After Ahom General Lachit Borphukan",
+"sum": "Union Home Minister Amit Shah announced that no CRPF personnel lost their lives in 2026, marking a first in nearly four decades. Speaking at the CRPF Group Centre in Neemuch, Madhya Pradesh, he unveiled a statue of 17th-century Ahom general Lachit Borphukan. The Neemuch campus has officially been renamed the Veer Lachit Borphukan Group Centre, CRPF.",
+"facts": [
+"The CRPF Group Centre campus in Neemuch, Madhya Pradesh, was renamed Veer Lachit Borphukan Group Centre.",
+"Union Home Minister Amit Shah stated that no CRPF personnel were killed in 2026, a first in nearly 35 to 40 years.",
+"Lachit Borphukan was a 17th-century Ahom general who defeated Mughal ruler Aurangzeb's army."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/for-first-time-in-decades-no-crpf-personnel-was-killed-this-year-says-union-minister-amit-shah/article71857024.ece",
+"q": "The CRPF Group Centre campus in which location was renamed after Ahom general Lachit Borphukan?",
+"a": "Neemuch",
+"w": [
+"Bhopal",
+"Gedaref",
+"Kanakapura"
+],
+"auto": true
+},
+{
+"date": "2026-12-24",
+"cat": "Economy",
+"head": "Union Cabinet Approves Revamped Model Bilateral Investment Treaty",
+"sum": "The Union Cabinet approved a revised model Bilateral Investment Treaty aimed at making the investment framework more investor-friendly and attracting foreign capital. The revamped framework replaces an older version approved in 2015 and focuses on strengthening investor protection while shortening dispute resolution timelines. India has signed nearly 90 bilateral investment treaties overall.",
+"facts": [
+"The revised model Bilateral Investment Treaty framework replaces the previous model version approved in 2015.",
+"India has signed nearly 90 bilateral investment treaties to date, including recent ones with Israel, Uzbekistan, and the UAE.",
+"The new framework aims to improve investor confidence by strengthening protections and shortening dispute resolution timelines."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
+"q": "Which year's model framework does the revamped Bilateral Investment Treaty approved by the Cabinet replace?",
+"a": "2015",
+"w": [
+"2011",
+"2018",
+"2020"
+],
+"auto": true
+},
+{
+"date": "2026-12-24",
+"cat": "Polity",
+"head": "Lok Sabha Records Introduction of 154 Private Members' Bills in Single Sitting",
+"sum": "A record 154 private members' Bills were introduced in the Lok Sabha during a single sitting on December 24, 2026. This surpassed the earlier record of 145 Bills introduced on December 3, 2021. Across India's parliamentary history, only 14 private members' Bills have successfully become law since Independence.",
+"facts": [
+"A new single-day record of 154 private members' Bills was set in the Lok Sabha on December 24, 2026.",
+"The previous single-day record was 145 Bills introduced on December 3, 2021.",
+"Only 14 private members' Bills have become law in India since Independence."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/lok-sabha-sees-record-154-private-members-bills-introduced-in-a-day/article71856469.ece",
+"q": "How many private members' Bills have become law in India since Independence?",
+"a": "14",
+"w": [
+"145",
+"154",
+"25"
+],
+"auto": true
+},
 {
 "date": "2026-12-22",
 "cat": "World",
@@ -1119,5 +1245,5 @@
 "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
 ],
-"auto_run": "2026-12-22T07:08:55+05:30"
+"auto_run": "2026-12-26T06:53:24+05:30"
 }
