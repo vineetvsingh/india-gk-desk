@@ -1,6 +1,111 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-29",
 "items": [
+{
+"date": "2026-12-29",
+"cat": "Economy",
+"head": "RBI Releases Report on Trend and Progress of Banking in India 2025-26",
+"sum": "The Reserve Bank of India published its Report on Trend and Progress of Banking in India 2025-26. It showed households were the biggest suppliers of funds to scheduled commercial banks, holding 58.3% of total deposits at end-March 2026, while the credit-deposit ratio climbed to 82.1%.",
+"facts": [
+"Households contributed 58.3% of total deposits in scheduled commercial banks at end-March 2026.",
+"Non-financial corporations accounted for 19% of deposits, while financial corporations held 7.9%.",
+"The credit-deposit ratio of scheduled commercial banks rose from 79.4% to 82.1% at end-March 2026."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+"q": "According to the RBI, what share of scheduled commercial bank deposits did households hold at end-March 2026?",
+"a": "58.3%",
+"w": [
+"19%",
+"7.9%",
+"76%"
+],
+"auto": true
+},
+{
+"date": "2026-12-28",
+"cat": "Sports",
+"head": "Grandmaster V. Pranav Wins FIDE World Rapid Chess Championship",
+"sum": "Indian Grandmaster Pranav V won the FIDE World Rapid Chess Championship Open title in Istanbul. He defeated compatriot R. Praggnanandhaa in the final round to conclude the championship unbeaten with 10 points out of 13 rounds, becoming the second Indian to claim the Open crown after Viswanathan Anand.",
+"facts": [
+"Pranav V became the only Indian besides Viswanathan Anand to win the World Rapid Chess Championship Open title.",
+"He finished the 13-round tournament unbeaten with 10 points after beating R. Praggnanandhaa in the final round.",
+"The World Rapid Chess Championship was held in Istanbul."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-grandmaster-v-pranav-wins-world-rapid-chess-championship-open-title-in-istanbul/",
+"q": "Who became the first Indian after Viswanathan Anand to win the World Rapid Chess Championship Open title?",
+"a": "Pranav V",
+"w": [
+"R Praggnanandhaa",
+"Arjun Erigaisi",
+"Nodirbek Abdusattorov"
+],
+"auto": true
+},
+{
+"date": "2026-12-28",
+"cat": "Economy",
+"head": "Parliament Considers Goods and Services Tax Amendment Bills, 2026",
+"sum": "The Rajya Sabha debated and returned three GST amendment bills to the Lok Sabha. The amendments aim to aid small businesses by decriminalising certain offences, increasing the prosecution threshold to ₹5 crore, and eliminating arrest powers of tax officers.",
+"facts": [
+"The amendments raise the monetary threshold for launching prosecution under GST to ₹5 crore.",
+"The bills introduce a minimum threshold of ₹10,000 for issuing GST notices.",
+"The general penalty is lowered from ₹25,000 to ₹10,000 under the amendments."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece",
+"q": "Under the GST Amendment Bills, what is the raised threshold for launching prosecution?",
+"a": "₹5 crore",
+"w": [
+"₹1 crore",
+"₹2 crore",
+"₹10 crore"
+],
+"auto": true
+},
+{
+"date": "2026-12-28",
+"cat": "Polity",
+"head": "Rajya Sabha Passes Railways Amendment Bill 2026",
+"sum": "The Rajya Sabha passed the Railways (Amendment) Bill, 2026, which amends the Railways Act, 1989. The legislation creates a separate regulatory framework for high-speed railway corridors, such as bullet trains, and introduces alternative safety certification and inspection mechanisms.",
+"facts": [
+"The Bill amends the Railways Act, 1989 to establish regulatory norms for high-speed rail corridors.",
+"Clause 3 allows the Centre to exempt notified railways from the Railways Act and formulate distinct rules.",
+"The legislation was passed by the Rajya Sabha following an Opposition walkout."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece",
+"q": "Which Act does the Railways (Amendment) Bill, 2026 seek to amend?",
+"a": "Railways Act, 1989",
+"w": [
+"Railways Act, 1956",
+"Railways Act, 2005",
+"Indian Railways Board Act, 1905"
+],
+"auto": true
+},
+{
+"date": "2026-12-28",
+"cat": "Economy",
+"head": "RBI Operationalises Public Directory of Digital Lending Applications",
+"sum": "The Reserve Bank of India has operationalised a public directory of Digital Lending Applications to assist citizens in verifying associations with regulated entities. The initiative is part of wider government and central bank actions to curb fraud and predatory recovery practices.",
+"facts": [
+"The public directory of Digital Lending Applications had 3,207 entries as of December 22.",
+"Authorities blocked 674 fraudulent loan applications up to November 30.",
+"The Indian Digital Payment Intelligence Corporation was established to detect suspicious transactions."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/rbi-operationalises-public-directory-of-digital-lending-applications-to-curb-frauds/",
+"q": "How many fraudulent loan applications were blocked till November 30 according to the Ministry of Finance?",
+"a": "674",
+"w": [
+"3,207",
+"1,250",
+"456"
+],
+"auto": true
+},
 {
 "date": "2026-12-25",
 "cat": "Defence",
@@ -1245,5 +1350,5 @@
 "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
 ],
-"auto_run": "2026-12-26T06:53:24+05:30"
+"auto_run": "2026-12-29T19:15:58+05:30"
 }
