@@ -1,6 +1,18 @@
 {
-"updated": "2026-12-30T17:48:52Z",
+"updated": "2026-12-31T06:53:34Z",
 "items": [
+{
+"kind": "post",
+"sec": "world",
+"post": "UN Secretary-General",
+"name": "António Guterres",
+"signal": "leaving",
+"head": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/antonio-guterres-wraps-up-his-10-year-tenure-as-un-secretary-general/article71875457.ece",
+"t": "2026-12-31T05:53:54Z",
+"msg": "Headline: “António Guterres wraps up his 10-year tenure as UN Secretary-General” (The Hindu, 2026-12-31). Check whether António Guterres is leaving or the term has changed."
+},
 {
 "kind": "post",
 "sec": "bureau",
