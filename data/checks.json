@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T06:53:34Z",
+"updated": "2026-12-31T21:58:45Z",
 "items": [
 {
 "kind": "post",
@@ -60,6 +60,12 @@
 "d": "14 Dec 2026",
 "t": "CPI inflation for November 2026 is released",
 "msg": "“CPI inflation for November 2026 is released” was due 14 Dec 2026. Add what happened and remove the entry from upcoming."
+},
+{
+"kind": "date",
+"d": "31 Dec 2026",
+"t": "UN Secretary-General António Guterres's term ends; successor not yet chosen",
+"msg": "“UN Secretary-General António Guterres's term ends; successor not yet chosen” was due 31 Dec 2026. Add what happened and remove the entry from upcoming."
 },
 {
 "kind": "link",
